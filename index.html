@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BizCraft — learn business by running one</title>
+  <meta name="description" content="BizCraft is a short, replayable edutainment game: run a food truck, bookshop or laundromat, make real pricing and cash decisions, and learn the business terms behind every result.">
+  <meta name="theme-color" content="#0d1327">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" data-action="home" aria-label="BizCraft home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-name">BizCraft</span>
+      </button>
+      <div class="hud" id="hud" aria-label="Progress"></div>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>BizCraft · 18 short lessons · no accounts, progress stays in this browser</span>
+      <button type="button" class="link-btn" data-action="glossary">Glossary</button>
+    </div>
+  </footer>
+
+  <dialog id="glossary-dialog" class="modal" aria-labelledby="glossary-title">
+    <div class="modal-head">
+      <h2 id="glossary-title">Glossary</h2>
+      <button type="button" class="btn btn-small btn-ghost" data-action="close-glossary">Close</button>
+    </div>
+    <div class="modal-search">
+      <input type="search" id="glossary-search" placeholder="Search a term…" aria-label="Search glossary terms" autocomplete="off">
+    </div>
+    <div class="modal-body" id="glossary-body"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">BizCraft needs JavaScript to run. It is a plain HTML/CSS/JS game with no tracking.</div>
+  </noscript>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

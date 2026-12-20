@@ -1,0 +1,11 @@
+{
+  "name": "bizcraft",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BizCraft — short edutainment business puzzles with real money sense (plain HTML/CSS/JS, no build step).",
+  "scripts": {
+    "test": "node tests/run-tests.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}
