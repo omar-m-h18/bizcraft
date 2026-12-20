@@ -38,8 +38,8 @@ No hints, no skip buttons, no paid answers. The simulation is deterministic: the
 ```
 index.html                  app shell, top bar, glossary dialog
 css/
-  fonts.css                 @font-face rules (local woff2 files, works offline)
-  styles.css                full visual system (dark navy + amber/teal, pixel UI)
+  fonts.css                 @font-face rules (Silkscreen display + Space Grotesk UI/body; local woff2, works offline)
+  styles.css                full visual system (dark navy + amber/teal; pixel headings, readable body text)
 js/
   app.js                    router, screen rendering, events, glossary, dialog
   core/
@@ -60,7 +60,7 @@ js/
     scenarios/laundromat.js Spin Cycle — 6 lessons
     index.js                collects scenarios, exposes lookups
 tests/run-tests.mjs         node test suite (npm test)
-assets/                     favicon + two local pixel fonts (woff2)
+assets/                     favicon + local fonts: Silkscreen (display) and Space Grotesk (all UI/body text), woff2 + OFL licence
 ```
 
 ## Editing content

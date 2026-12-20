@@ -209,6 +209,14 @@ function renderHome() {
       ${sceneHtml('hero', 0, 'hero-art')}
     </section>
 
+    <section id="biz-section" aria-labelledby="pick-title">
+      <div class="section-head">
+        <h2 id="pick-title">Pick a business</h2>
+        <span class="section-note">All three are open from lesson one.</span>
+      </div>
+      <div class="biz-grid">${bizCards}</div>
+    </section>
+
     <section class="steps" id="how" aria-label="How BizCraft works">
       <div class="step">
         <div class="step-num">01</div>
@@ -225,14 +233,6 @@ function renderHome() {
         <h3>See why</h3>
         <p>The ledger, a chart and a plain explanation using the real term: contribution margin, cash flow, break-even point.</p>
       </div>
-    </section>
-
-    <section id="biz-section" aria-labelledby="pick-title">
-      <div class="section-head">
-        <h2 id="pick-title">Pick a business</h2>
-        <span class="section-note">All three are open from lesson one.</span>
-      </div>
-      <div class="biz-grid">${bizCards}</div>
     </section>
 
     <div class="home-lower">

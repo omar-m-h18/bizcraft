@@ -1,3 +1,4 @@
-@font-face { font-family: 'Pixelify Sans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('../assets/fonts/pixelify-sans-400_700.woff2') format('woff2'); }
+/* Self-hosted fonts. Silkscreen: display headings only. Space Grotesk: all UI and body text (OFL, see assets/fonts/OFL-SpaceGrotesk.txt). */
+@font-face { font-family: 'Space Grotesk'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('../assets/fonts/space-grotesk-latin-var.woff2') format('woff2'); }
 @font-face { font-family: 'Silkscreen'; font-style: normal; font-weight: 400; font-display: swap; src: url('../assets/fonts/silkscreen-400.woff2') format('woff2'); }
 @font-face { font-family: 'Silkscreen'; font-style: normal; font-weight: 700; font-display: swap; src: url('../assets/fonts/silkscreen-700.woff2') format('woff2'); }
