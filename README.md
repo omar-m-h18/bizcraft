@@ -51,7 +51,7 @@ js/
   ui/
     art.js                  procedural pixel art scenes + sprite icons (canvas)
     view.js                 small HTML helpers (stars, chips, term links, scenes)
-    audio.js                procedural WebAudio blips (no audio files)
+    audio.js                procedural WebAudio foley: taps, thuds, clinks and whooshes — no music (no audio files)
   content/
     glossary.js             25 terms with definitions and examples
     businesses.js           3 businesses, upgrade ladders, stage names
@@ -95,7 +95,7 @@ Everything is data-driven. A scenario lives in `js/content/scenarios/<business>.
 - **Mastery + adaptive review**: each concept keeps an exponential moving average of performance; the home page's "Good next rep" picks the weakest completed lesson and lists the terms to revise.
 - **Economy**: first-time stars pay 25/40/55 coins (1/2/3★); improving a best pays 15 coins per extra star; replays of a worse result never lower stars or pay again. Upgrades cost 40/90/160 per business and change the painted scene.
 - **Art** (`js/ui/art.js`): scenes are 160×96 pixel canvases scaled with `image-rendering: pixelated`; `paintScene(canvas, kind, level, { rain })` draws everything procedurally. Object-only: no people, animals or plants.
-- **Audio** (`js/ui/audio.js`): all blips are synthesised with WebAudio; the Sound toggle persists in the save.
+- **Audio** (`js/ui/audio.js`): all sounds are synthesised with WebAudio as short percussive foley (filtered noise taps, thuds, clinks, a whoosh); no melodies, loops or audio files. The Sound toggle persists in the save.
 - **Save**: single key `bizcraft-save-v1` in `localStorage`; `hydrate()` merges partial/corrupt data onto defaults so an old save never crashes the game. Settings → Reset progress wipes it.
 
 ## Accessibility & responsive notes
